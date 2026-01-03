@@ -1,0 +1,124 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #000000;
+}
+
+
+header {
+    background: #333;
+    color: white;
+    padding: 30px;
+    
+    text-align: center;
+}
+
+ nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+h2::selection{
+
+  background: yellow;
+  color: rgb(1, 4, 10);
+}
+
+
+
+.hero {
+    background: #4a90e2;
+    color: #000000;
+    padding: 60px;
+    text-align: center;
+     
+}
+
+#hero-img {
+    height: 200px;   
+    width: 300px;  
+    
+    transition: transform 2.5s ease;
+    
+       
+}
+#hero-img:hover {
+  transform: translateY(-100px);
+   
+ 
+}
+
+
+.gallery .grid {
+    background-color: rgb(68, 166, 232);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3,1fr);
+    margin: 0px;
+    padding: 50px;
+}
+
+#contact{
+    background-color: burlywood;
+}
+
+.contact-form form {
+    background: #e1838f;
+    width: 300px;
+    height: 300px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+button:hover { 
+     
+    padding: 15px;
+    margin-top: 15px;
+    background: #c11d1d;
+    color: white;
+    border: none;
+}
+
+
+
+div{
+    background: #8508eb;
+}
+#about{
+    background: #92c0ed;
+    text-decoration: solid;
+}
+
+#index{
+    background-color: #92c0ed;
+    image: center;
+    
+    font-weight: 700;
+    color: #000000;
+
+pre{
+    font-size: larger;
+}
+
+#infosys{
+    background-color: #b20a0a;
+    color: white;
+   
+}
+ 
+}
+
+@media (max-width: 600px) {
+  body {
+    background-color: lightblue;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+}
